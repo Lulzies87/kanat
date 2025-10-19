@@ -1,0 +1,58 @@
+<svg viewBox="0 0 1200 900" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="900" fill="#ffffff"/>
+  
+  <!-- Header -->
+  <rect width="1200" height="74" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="30" y="50" font-size="24" font-weight="bold" fill="#452A7A" font-family="Arial">קנק</text>
+  
+  <!-- Banner -->
+  <rect y="74" width="1200" height="300" fill="#999999"/>
+  <rect y="74" width="1200" height="300" fill="url(#bannerGradient)" opacity="0.4"/>
+  <text x="600" y="200" font-size="48" font-weight="bold" fill="white" text-anchor="middle" font-family="Arial">קנק - טבע קן</text>
+  <rect x="400" y="240" width="150" height="40" rx="6" fill="#0AB285"/>
+  <text x="475" y="263" font-size="16" font-weight="bold" fill="white" text-anchor="middle" font-family="Arial">לפרטים נוספים</text>
+  
+  <!-- Services Section -->
+  <rect y="374" width="1200" height="150" fill="#f0eef4"/>
+  <text x="600" y="410" font-size="32" font-weight="bold" fill="#452A7A" text-anchor="middle" font-family="Arial">ענפי הפנע</text>
+  
+  <!-- Services Grid -->
+  <rect x="50" y="440" width="300" height="60" fill="#ffffff" stroke="#cccccc" stroke-width="1" rx="4"/>
+  <text x="200" y="472" font-size="16" fill="#452A7A" text-anchor="middle" font-family="Arial">ענפי הפנע 01</text>
+  
+  <rect x="450" y="440" width="300" height="60" fill="#ffffff" stroke="#cccccc" stroke-width="1" rx="4"/>
+  <text x="600" y="472" font-size="16" fill="#452A7A" text-anchor="middle" font-family="Arial">ענפי הפנע 02</text>
+  
+  <rect x="850" y="440" width="300" height="60" fill="#ffffff" stroke="#cccccc" stroke-width="1" rx="4"/>
+  <text x="1000" y="472" font-size="16" fill="#452A7A" text-anchor="middle" font-family="Arial">ענפי הפנע 03</text>
+  
+  <!-- News Section -->
+  <rect y="550" width="1200" height="250" fill="#ffffff"/>
+  <text x="600" y="585" font-size="32" font-weight="bold" fill="#452A7A" text-anchor="middle" font-family="Arial">מה חדש בקנק?</text>
+  
+  <!-- News Cards -->
+  <rect x="50" y="620" width="1100" height="150" fill="#f9f9f9" stroke="#e0e0e0" stroke-width="1" rx="4"/>
+  <rect x="50" y="620" width="200" height="150" fill="#cccccc" rx="4"/>
+  <text x="280" y="650" font-size="16" font-weight="bold" fill="#452A7A" font-family="Arial">כותרת חדשה</text>
+  <text x="280" y="675" font-size="14" fill="#666666" font-family="Arial">תיאור קצר של הידיעה החדשה בקנק</text>
+  <text x="280" y="755" font-size="12" fill="#0AB285" font-family="Arial">כותב</text>
+  <text x="1050" y="755" font-size="12" fill="#999999" font-family="Arial" text-anchor="end">20.10.25</text>
+  
+  <!-- Footer -->
+  <rect y="800" width="1200" height="100" fill="#452A7A"/>
+  <text x="600" y="835" font-size="18" fill="white" text-anchor="middle" font-family="Arial">צור קשר איתנו</text>
+  <text x="600" y="860" font-size="14" fill="#cccccc" text-anchor="middle" font-family="Arial">kanat@kanat.co.il | 03-6270200</text>
+  
+  <!-- FAB -->
+  <circle cx="1100" cy="700" r="35" fill="#452A7A"/>
+  <text x="1100" y="710" font-size="24" fill="white" text-anchor="middle" font-family="Arial">💬</text>
+  
+  <!-- Gradients -->
+  <defs>
+    <linearGradient id="bannerGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#000000;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#000000;stop-opacity:0.1" />
+    </linearGradient>
+  </defs>
+</svg>
