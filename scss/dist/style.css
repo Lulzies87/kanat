@@ -1,0 +1,269 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  max-width: 375px;
+  background-color: #ffffff;
+  margin: 0 auto;
+}
+
+body {
+  font-family: "Assistant", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Assistant", sans-serif;
+}
+
+nav,
+.navigation {
+  font-family: "Assistant", sans-serif;
+}
+
+button,
+.btn {
+  font-family: "Assistant", sans-serif;
+  background-color: #0ab285;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  border: none;
+  border-radius: 6px;
+  color: #ffffff;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  width: 375px;
+  margin: 0 auto;
+  background-color: #452a7a;
+  z-index: 1000;
+}
+
+nav {
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7px 0;
+}
+
+.menu-icons {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 40%;
+}
+
+.updates-bar-container {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  height: 40px;
+  overflow: hidden;
+  z-index: 20;
+}
+
+.updates-bar {
+  height: 100%;
+  width: max-content;
+  display: flex;
+  align-items: center;
+  gap: 19px;
+  padding: 0 14px;
+  color: #ffffff;
+  background-color: #452a7a;
+}
+.updates-bar__title {
+  font-size: 18px;
+  font-weight: 600;
+  transform: translateY(-2px);
+}
+.updates-bar__updates {
+  font-size: 18px;
+  font-weight: 300;
+  transform: translateY(-2px);
+}
+
+.hero-image-container {
+  position: relative;
+  display: block;
+  width: 100%;
+  overflow: hidden;
+}
+
+.hero-image-container > img {
+  width: 100%;
+  height: 572px;
+  display: block;
+  object-position: center bottom;
+  object-fit: cover;
+}
+
+.gradient-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 656px;
+  height: 572px;
+  background: linear-gradient(274.2deg, rgba(0, 0, 0, 0.4) 0.14%, rgba(0, 0, 0, 0.01) 115.32%, rgba(0, 0, 0, 0) 138.32%);
+  pointer-events: none;
+}
+
+.hero-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0 24px;
+  color: #ffffff;
+  text-align: right;
+}
+.hero-content img {
+  max-width: 100%;
+  height: auto;
+}
+.hero-content h1 {
+  font-size: 38px;
+  font-weight: 650;
+  line-height: 44.5px;
+  margin-bottom: 4px;
+}
+.hero-content h2 {
+  font-size: 30px;
+  font-weight: 650;
+}
+.hero-content h3 {
+  font-size: 24px;
+  font-weight: 500;
+  margin: 6px 0 22px 0;
+}
+.hero-content__scroll-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 30px;
+  width: 100%;
+  gap: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-logo {
+  width: 115.3px;
+  height: 51px;
+  margin: 66px 0 12px 0;
+}
+
+.details {
+  width: 179px;
+  height: 50px;
+}
+.details__text {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+footer {
+  max-width: 375px;
+  background-color: #452a7a;
+  margin: 0 auto;
+  color: #ffffff;
+}
+footer p {
+  font-weight: 300;
+  font-size: 18px;
+  letter-spacing: 0%;
+}
+footer .footer-content {
+  padding: 36px 20px 0 20px;
+}
+footer .footer-content p {
+  line-height: 48px;
+}
+footer .footer-content h2 {
+  font-size: 24px;
+  font-weight: 650;
+  line-height: 70px;
+  letter-spacing: 0;
+}
+footer .logo {
+  margin-bottom: 10px;
+}
+footer .contact {
+  width: 179px;
+  height: 50px;
+  margin-bottom: 27px;
+}
+footer .contact .contact__text {
+  font-size: 20px;
+  font-weight: 600;
+}
+footer .horizontal-line {
+  width: 100%;
+}
+footer .general-information-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 27px;
+}
+footer .social-media-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin: 57px 0;
+}
+footer .bottom {
+  width: 100%;
+  background-color: #3d256d;
+  padding: 23px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+footer .bottom__line {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+footer .bottom__line p {
+  line-height: 48px;
+}
+footer .bottom__dooble {
+  font-size: 22px;
+  line-height: 24px;
+  font-weight: 500;
+  margin-top: 30px;
+}
+
+/*
+Theme Name: Kanat's Theme
+Author: Lilach
+Version: 1.0
+*/

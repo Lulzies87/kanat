@@ -1,0 +1,58 @@
+@use "variables" as *;
+
+header {
+  position: sticky;
+  top: 0;
+  width: 375px;
+  margin: 0 auto;
+  background-color: $primary;
+  z-index: 1000;
+}
+
+nav {
+  background-color: $site-background;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7px 0;
+}
+
+.menu-icons {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 40%;
+}
+
+.updates-bar-container {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  height: 40px;
+  overflow: hidden;
+  z-index: 20;
+}
+
+.updates-bar {
+  height: 100%;
+  width: max-content;
+  display: flex;
+  align-items: center;
+  gap: 19px;
+  padding: 0 14px;
+  color: $foreground;
+  background-color: $primary;
+
+  &__title {
+    font-size: 18px;
+    font-weight: 600;
+    transform: translateY(-2px);
+  }
+
+  &__updates {
+    font-size: 18px;
+    font-weight: 300;
+    transform: translateY(-2px);
+  }
+}

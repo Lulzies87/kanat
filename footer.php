@@ -1,47 +1,51 @@
-<?php
-/**
- * Kanat Footer Template
- * 
- * @package kanat
- */
+<footer role="contentinfo">
+    <div class="footer-content">
+        <img class="logo" src="<?php echo get_template_directory_uri(); ?>/assets/icons/iconLogo.svg" alt="">
+        <img class="horizontal-line" src="<?php echo get_template_directory_uri(); ?>/assets/icons/line.svg" alt="">
+        <h2>אנחנו פה בשבילך ונשמח לעזור!</h2>
+        <button class="contact btn">
+            <p class="contact__text">צרו איתנו קשר</p>
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/icons/arrowSmall.svg" alt="">
+        </button>
 
-?>
+        <p>כתובת: דרך מנחם בגין 74, ת.ד 51231 תל-אביב 6721516</p>
+        <p>טלפון: 03-6270200</p>
+        <p>פקס: 03-6270206</p>
+        <p>דוא״ל: kanat@kanat.co.il</p>
 
-        <!-- Footer -->
-        <footer class="site-footer">
-            <div class="footer-top">
-                <div class="contact-section">
-                    <button class="contact-btn">
-                        <span><?php esc_html_e( 'צור קשר איתנו', 'kanat' ); ?></span>
-                        <svg width="7" height="11" viewBox="0 0 7 11" stroke="white" stroke-width="2" fill="none">
-                            <path d="M1 1L5.5 5.5L1 10" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                    </button>
-                    <div class="contact-info">
-                        <p><?php esc_html_e( 'כתובת: רחוב מנחם בגין 74, ת.ד 51231', 'kanat' ); ?><br><?php esc_html_e( 'תל-אביב 151676', 'kanat' ); ?></p>
-                        <p><?php esc_html_e( 'טלפון: 03-6270200', 'kanat' ); ?><br><?php esc_html_e( 'פקס: 03-6270206', 'kanat' ); ?><br><?php esc_html_e( 'דוא"ל: kanat@kanat.co.il', 'kanat' ); ?></p>
-                    </div>
-                    <h3><?php esc_html_e( '!אנחנו כאן בשבילכם ונוסעים לעולם', 'kanat' ); ?></h3>
-                </div>
-            </div>
-
-            <div class="footer-bottom">
-                <div class="footer-logo">
-                    <img src="<?php echo get_template_directory_uri(); ?>/assets/images/footer-logo.png" alt="Footer Logo">
-                </div>
-                <div class="footer-links">
-                    <span><?php esc_html_e( 'תנאת ושימוש', 'kanat' ); ?></span>
-                    <span><?php esc_html_e( 'הצהרת פרטיות', 'kanat' ); ?></span>
-                </div>
-                <div class="footer-copyright">
-                    <span><?php esc_html_e( 'כל הזכויות שמורות לקנק 2021©', 'kanat' ); ?></span>
-                    <span><?php esc_html_e( 'מפת אתר', 'kanat' ); ?></span>
-                </div>
-                <div class="footer-brand">dooble</div>
-            </div>
-        </footer>
+        <div class="general-information-title">
+            <h2>מידע כללי</h2>
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/icons/arrowDown.svg" alt="">
+        </div>
+        <img class="horizontal-line" src="<?php echo get_template_directory_uri(); ?>/assets/icons/line.svg" alt="">
+        <div class="social-media-links">
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/icons/iconTelegram.svg" alt="">
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/icons/iconLinkedIn.svg" alt="">
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/icons/iconYouTube.svg" alt="">
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/icons/iconInstagram.svg" alt="">
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/icons/iconTwitter.svg" alt="">
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/icons/iconFacebook.svg" alt="">
+        </div>
     </div>
 
-    <?php wp_footer(); ?>
+    <div class="bottom">
+        <div class="bottom__line">
+            <p>כל הזכויות שמורות לקנט <?php echo date('Y'); ?>©</p>
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/icons/lineVerticalSmall.svg" alt="">
+            <p>מפת אתר</p>
+        </div>
+
+        <div class="bottom__line">
+            <p>תנאי שימוש ופרטיות</p>
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/icons/lineVerticalSmall.svg" alt="">
+            <p>הצהרת נגישות</p>
+        </div>
+
+        <p class="bottom__dooble">dooble</p>
+    </div>
+
+</footer>
+<script src="/js/main.js" defer></script>
 </body>
+
 </html>
